@@ -1,2 +1,3 @@
-# mini-bug-tracker-dukw
-Mini Bug Tracker for automated issue commenting
+# Mini Bug Tracker Dukw
+
+Automated issue comment bot repository.
